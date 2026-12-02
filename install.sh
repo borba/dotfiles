@@ -67,6 +67,13 @@ if [[ ! -e "$HOME/.gitconfig-local" ]]; then
   run touch "$HOME/.gitconfig-local"
 fi
 
+# Configuração do Claude Code: repo privado à parte, que este não conhece.
+DOTCLAUDE="$HOME/mine/dotclaude/install.sh"
+if [[ -x "$DOTCLAUDE" ]]; then
+  print "\ndotclaude:"
+  if $DRY_RUN; then "$DOTCLAUDE" --dry-run; else "$DOTCLAUDE"; fi
+fi
+
 print "\nPronto. Para instalar as ferramentas: brew bundle --file=$REPO/Brewfile"
 if [[ -d "$BACKUP" ]]; then
   print "Confira o que estava em $BACKUP e leve o que for desta máquina para ~/.zshrc-local"

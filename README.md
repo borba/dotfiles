@@ -67,6 +67,7 @@ echo 180 > ~/.dotfiles-machine
 - `~/.zshrc-local`: segredos e tudo o que for de uma máquina só.
 - `~/.Brewfile.local`: pacotes de uma máquina só.
 - `~/.gitconfig-local`: nome, e-mail e outros ajustes do git de uma máquina só.
+- Configuração do Claude Code: fica num repositório privado à parte. Se ele estiver clonado em `~/mine/dotclaude`, o `install.sh` chama o instalador dele, repassando o `--dry-run`.
 
 ## Plugins do zsh
 
